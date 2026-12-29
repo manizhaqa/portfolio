@@ -30,7 +30,7 @@ body {
 }
 
 a {
-  color: var(--accent-dark);
+  color: var(--cream);
   font-weight: 700;
   text-decoration: none;
 }
@@ -219,6 +219,12 @@ a:hover {
   font-size: 0.95rem;
   font-style: italic;
   font-weight: 500;
+}
+
+.card a,
+.footer a,
+.back-link {
+  text-decoration: underline;
 }
 
 .card h3 {
