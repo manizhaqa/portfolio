@@ -2,7 +2,7 @@
 
 ## Overview
 
-This case study is based on my work as a Senior Quality Engineer supporting a billing platform migration from Chargify to NetSuite/ZoneBilling. The work required careful validation of subscription lifecycle behavior, billing logic, invoicing outcomes, and cross-system data consistency.
+This case study is based on my work as a Senior Quality Engineer supporting a migration from one billing platform to another. The work required careful validation of subscription lifecycle behavior, billing logic, invoicing outcomes, and cross-system data consistency.
 
 Billing workflows are high-risk because defects can affect customers, revenue, reporting, and internal operations. My role was to help the team understand expected behavior, uncover edge cases, document risk, and validate that the system behaved correctly before release.
 
